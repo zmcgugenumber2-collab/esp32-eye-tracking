@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 220" width="920" height="220" font-family="Segoe UI, Microsoft YaHei, sans-serif">
+  <rect width="920" height="220" fill="#f8fafc"/>
+  <g stroke="#334155" stroke-width="2" fill="#ffffff">
+    <rect x="24" y="48" width="220" height="124" rx="12"/>
+    <rect x="350" y="48" width="220" height="124" rx="12"/>
+    <rect x="676" y="48" width="220" height="124" rx="12"/>
+  </g>
+  <text x="134" y="82" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">ESP32-S3-CAM</text>
+  <text x="134" y="110" text-anchor="middle" font-size="13" fill="#475569">视频采集 + 人脸检测</text>
+  <text x="134" y="132" text-anchor="middle" font-size="13" fill="#475569">HTTP /status 输出坐标</text>
+  <text x="134" y="154" text-anchor="middle" font-size="12" fill="#0284c7">150ms 采集周期</text>
+
+  <text x="460" y="82" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">Python Bridge</text>
+  <text x="460" y="110" text-anchor="middle" font-size="13" fill="#475569">JSON 解析 · 坐标映射</text>
+  <text x="460" y="132" text-anchor="middle" font-size="13" fill="#475569">异常过滤 · 串口下发</text>
+  <text x="460" y="154" text-anchor="middle" font-size="12" fill="#0284c7">x,y\n @115200</text>
+
+  <text x="786" y="82" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">ESP32 + TFT</text>
+  <text x="786" y="110" text-anchor="middle" font-size="13" fill="#475569">行缓冲解析 · 线性插值</text>
+  <text x="786" y="132" text-anchor="middle" font-size="13" fill="#475569">眼球动画渲染</text>
+  <text x="786" y="154" text-anchor="middle" font-size="12" fill="#0284c7">端到端 &lt; 300ms</text>
+
+  <g stroke="#0284c7" stroke-width="2.5" fill="none">
+    <line x1="248" y1="110" x2="342" y2="110" marker-end="url(#arrow)"/>
+    <line x1="574" y1="110" x2="668" y2="110" marker-end="url(#arrow)"/>
+  </g>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#0284c7"/>
+    </marker>
+  </defs>
+  <text x="295" y="98" text-anchor="middle" font-size="11" fill="#0369a1">HTTP</text>
+  <text x="621" y="98" text-anchor="middle" font-size="11" fill="#0369a1">UART</text>
+  <text x="460" y="204" text-anchor="middle" font-size="12" fill="#64748b">3 秒无坐标 → ESP32 自动回中 (512,512)，防止画面僵死</text>
+</svg>
